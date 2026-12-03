@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LogSim · 主机日志服务仿真与配置检查</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="logo">▤</span>
+      <div>
+        LogSim <small>主机日志服务仿真 · 配置检查 · 故障复盘推演</small>
+      </div>
+    </div>
+    <nav class="tabs" id="navTabs">
+      <a href="#/" data-route="overview">舰队总览</a>
+      <a href="#/checks" data-route="checks">配置检查</a>
+      <a href="#/compare" data-route="compare">修改前后对比</a>
+    </nav>
+    <div class="top-meta" id="topMeta">加载中…</div>
+  </div>
+</header>
+
+<main>
+  <section id="view-overview" class="view"></section>
+  <section id="view-machine" class="view"></section>
+  <section id="view-checks" class="view"></section>
+  <section id="view-compare" class="view"></section>
+
+  <div class="footer-note">
+    LogSim 仿真工具 · 所有数据由确定性种子生成（数十台机器 / 数百个服务 / 36h 曲线 / 24h 故障 / 含重启机器）·
+    丢弃计数与保留范围均经逐条事件仿真 × 窗口推演对账
+  </div>
+</main>
+
+<div class="chart-tooltip" id="chartTooltip"></div>
+<script src="/app.js"></script>
+</body>
+</html>

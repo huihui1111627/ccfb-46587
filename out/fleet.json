@@ -1,0 +1,6554 @@
+{
+  "seed": 20261204,
+  "generatedAt": "2026-12-03T20:31:43Z",
+  "machines": [
+    {
+      "machine": {
+        "id": "m-01",
+        "hostname": "host-n-01",
+        "role": "user",
+        "zone": "cn-north-1",
+        "profile": "standard",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 32212254720,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        },
+        "rebootsSec": [
+          43200
+        ]
+      },
+      "services": [
+        {
+          "name": "inventory-svc",
+          "display": "inventory-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.469880077637189,
+          "byteMean": 281.8528015207077,
+          "seed": 20261204,
+          "incOffset": 12,
+          "incDur": 1554,
+          "incPeak": 6406.574631752809
+        },
+        {
+          "name": "api-gateway",
+          "display": "api-gateway",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.325156057420517,
+          "byteMean": 153.26515683148415,
+          "seed": 20261302,
+          "incOffset": 171,
+          "incDur": 858,
+          "incPeak": 8.282319819818198
+        },
+        {
+          "name": "sync-worker",
+          "display": "sync-worker",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 46.00819355368983,
+          "byteMean": 185.20451872697225,
+          "seed": 20261400,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "log-shipper",
+          "display": "log-shipper",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 22.581850988334775,
+          "byteMean": 141.50128974684432,
+          "seed": 20261498,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "worker-pool",
+          "display": "worker-pool",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.023359532818147,
+          "byteMean": 221.39358024264916,
+          "seed": 20261596,
+          "incOffset": 221,
+          "incDur": 707,
+          "incPeak": 9.223709123430192
+        },
+        {
+          "name": "db-writer",
+          "display": "db-writer",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.0958067481594174,
+          "byteMean": 220.16163408503667,
+          "seed": 20261694,
+          "incOffset": 220,
+          "incDur": 1252,
+          "incPeak": 6.251833151818464
+        },
+        {
+          "name": "cache-proxy",
+          "display": "cache-proxy",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.7107266475005034,
+          "byteMean": 237.21847299233676,
+          "seed": 20261792,
+          "incOffset": 34,
+          "incDur": 1061,
+          "incPeak": 10.101193957615745
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.2721623582341138,
+          "byteMean": 111.58608159720775,
+          "seed": 20261890,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.28371187805316594,
+          "byteMean": 156.36259680009968,
+          "seed": 20261988,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.17541445495461674,
+          "byteMean": 109.43438955919557,
+          "seed": 20262086,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "retry-worker",
+          "display": "retry-worker",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 0.5042711009421028,
+          "byteMean": 253.5408907388568,
+          "seed": 20262184,
+          "incOffset": 221,
+          "incDur": 917,
+          "incPeak": 981.9824741326245
+        },
+        {
+          "name": "cache-proxy-2",
+          "display": "cache-proxy-2",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.681797306483851,
+          "byteMean": 164.48043039564314,
+          "seed": 20262282,
+          "incOffset": 120,
+          "incDur": 900,
+          "incPeak": 8.045391919451554
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-02",
+        "hostname": "host-e-02",
+        "role": "web",
+        "zone": "cn-east-2",
+        "profile": "standard",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 33285996544,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "user-svc",
+          "display": "user-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 0.8192904521832505,
+          "byteMean": 293.429842337642,
+          "seed": 20361207,
+          "incOffset": 89,
+          "incDur": 2060,
+          "incPeak": 2045.7520268933088
+        },
+        {
+          "name": "settlement-svc",
+          "display": "settlement-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 2.0151438384881986,
+          "byteMean": 161.33851417431458,
+          "seed": 20361305,
+          "incOffset": 144,
+          "incDur": 717,
+          "incPeak": 9.676107725600632
+        },
+        {
+          "name": "kafka-consumer",
+          "display": "kafka-consumer",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 8.16960447458716,
+          "byteMean": 219.2763748305255,
+          "seed": 20361403,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cache-warm",
+          "display": "cache-warm",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 42.25384281116746,
+          "byteMean": 133.43967272971656,
+          "seed": 20361501,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "scheduler",
+          "display": "scheduler",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.1102047956816998,
+          "byteMean": 126.59214964344686,
+          "seed": 20361599,
+          "incOffset": 51,
+          "incDur": 879,
+          "incPeak": 6.144505882128028
+        },
+        {
+          "name": "worker-pool",
+          "display": "worker-pool",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.408561590540517,
+          "byteMean": 227.18519091006618,
+          "seed": 20361697,
+          "incOffset": 25,
+          "incDur": 1577,
+          "incPeak": 18.499362350884457
+        },
+        {
+          "name": "db-writer",
+          "display": "db-writer",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.6101930262820456,
+          "byteMean": 209.24592954110716,
+          "seed": 20361795,
+          "incOffset": 174,
+          "incDur": 1042,
+          "incPeak": 6.565026114317533
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.13425083714575645,
+          "byteMean": 81.3383826197926,
+          "seed": 20361893,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.2506829976185093,
+          "byteMean": 147.69503860471838,
+          "seed": 20361991,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.3122655380408942,
+          "byteMean": 83.40540493608668,
+          "seed": 20362089,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-03",
+        "hostname": "host-s-03",
+        "role": "batch",
+        "zone": "cn-south-1",
+        "profile": "standard",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 42949672960,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "checkout-svc",
+          "display": "checkout-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.3485751358455893,
+          "byteMean": 268.95462277068776,
+          "seed": 20461210,
+          "incOffset": 48,
+          "incDur": 1188,
+          "incPeak": 2975.8641277568695
+        },
+        {
+          "name": "order-svc",
+          "display": "order-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 2.673763158699948,
+          "byteMean": 168.54768038912945,
+          "seed": 20461308,
+          "incOffset": 51,
+          "incDur": 798,
+          "incPeak": 16.851113009773773
+        },
+        {
+          "name": "cache-warm",
+          "display": "cache-warm",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 46.17051954966297,
+          "byteMean": 201.03788997816068,
+          "seed": 20461406,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "metrics-collector",
+          "display": "metrics-collector",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 15.757640926906522,
+          "byteMean": 146.98425936342315,
+          "seed": 20461504,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "message-bus",
+          "display": "message-bus",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.281380493263532,
+          "byteMean": 203.00467762567263,
+          "seed": 20461602,
+          "incOffset": 67,
+          "incDur": 1578,
+          "incPeak": 8.300601855545702
+        },
+        {
+          "name": "report-svc",
+          "display": "report-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.816563843665385,
+          "byteMean": 210.7001135657614,
+          "seed": 20461700,
+          "incOffset": 67,
+          "incDur": 1300,
+          "incPeak": 11.30269103085857
+        },
+        {
+          "name": "product-api",
+          "display": "product-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 0.6298627514293672,
+          "byteMean": 221.88237988684077,
+          "seed": 20461798,
+          "incOffset": 164,
+          "incDur": 994,
+          "incPeak": 3.758785082531763
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.10422627708751935,
+          "byteMean": 148.2942203289983,
+          "seed": 20461896,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.09025594082215957,
+          "byteMean": 91.97427529760601,
+          "seed": 20461994,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.32182831753642327,
+          "byteMean": 95.24234972266069,
+          "seed": 20462092,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-04",
+        "hostname": "host-a-04",
+        "role": "web",
+        "zone": "ap-southeast-1",
+        "profile": "slow-forward",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 44023414784,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 120,
+          "burstEvents": 240,
+          "queueMaxEvents": 20000
+        }
+      },
+      "services": [
+        {
+          "name": "auth-svc",
+          "display": "auth-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 0.5786917324693939,
+          "byteMean": 251.61608267964138,
+          "seed": 20561213,
+          "incOffset": 69,
+          "incDur": 1324,
+          "incPeak": 3807.841940662152
+        },
+        {
+          "name": "checkout-svc",
+          "display": "checkout-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 2.6111599601727153,
+          "byteMean": 150.08945579834028,
+          "seed": 20561311,
+          "incOffset": 31,
+          "incDur": 1274,
+          "incPeak": 19.838737326751744
+        },
+        {
+          "name": "nginx-access",
+          "display": "nginx-access",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 22.45942573619917,
+          "byteMean": 187.1488319255271,
+          "seed": 20561409,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "sync-worker",
+          "display": "sync-worker",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 47.8734090417239,
+          "byteMean": 149.6307019665157,
+          "seed": 20561507,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "report-svc",
+          "display": "report-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.3381379873171166,
+          "byteMean": 133.16294291132962,
+          "seed": 20561605,
+          "incOffset": 211,
+          "incDur": 1270,
+          "incPeak": 8.90316946097435
+        },
+        {
+          "name": "product-api",
+          "display": "product-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.7417608297460028,
+          "byteMean": 178.4734650257039,
+          "seed": 20561703,
+          "incOffset": 5,
+          "incDur": 778,
+          "incPeak": 11.053514109376573
+        },
+        {
+          "name": "search-api",
+          "display": "search-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.9474025323683297,
+          "byteMean": 120.29965170766636,
+          "seed": 20561801,
+          "incOffset": 128,
+          "incDur": 792,
+          "incPeak": 9.976762111886693
+        },
+        {
+          "name": "kubelet",
+          "display": "kubelet",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.16443855604080374,
+          "byteMean": 122.4966871879524,
+          "seed": 20561899,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.20667089171239106,
+          "byteMean": 127.80860010505526,
+          "seed": 20561997,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.3059449366725584,
+          "byteMean": 90.09660800831968,
+          "seed": 20562095,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "timeout-scanner",
+          "display": "timeout-scanner",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 0.6585400505741658,
+          "byteMean": 187.11098306365676,
+          "seed": 20562193,
+          "incOffset": 200,
+          "incDur": 1007,
+          "incPeak": 1023.450236526147
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-05",
+        "hostname": "host-n-05",
+        "role": "user-edge",
+        "zone": "cn-north-1",
+        "profile": "memory-box",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 35433480192,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "volatile",
+            "name": "tmpfs runtime journal",
+            "backend": "memory",
+            "path": "/run/log/logd",
+            "maxUseBytes": 134217728,
+            "segmentMaxBytes": 8388608,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 50000
+        },
+        "rebootsSec": [
+          21600,
+          87300
+        ]
+      },
+      "services": [
+        {
+          "name": "order-svc",
+          "display": "order-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.3862813298571617,
+          "byteMean": 303.6310588952589,
+          "seed": 20661216,
+          "incOffset": 122,
+          "incDur": 1135,
+          "incPeak": 3416.0389023426883
+        },
+        {
+          "name": "user-svc",
+          "display": "user-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.258572392474834,
+          "byteMean": 181.8374433939059,
+          "seed": 20661314,
+          "incOffset": 128,
+          "incDur": 716,
+          "incPeak": 9.293390897287503
+        },
+        {
+          "name": "node-exporter",
+          "display": "node-exporter",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 14.7890354125036,
+          "byteMean": 157.79904905707622,
+          "seed": 20661412,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "nginx-access",
+          "display": "nginx-access",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 26.1314240844354,
+          "byteMean": 132.25681254341225,
+          "seed": 20661510,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cache-proxy",
+          "display": "cache-proxy",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.5911272621664647,
+          "byteMean": 168.3694218295967,
+          "seed": 20661608,
+          "incOffset": 180,
+          "incDur": 1091,
+          "incPeak": 17.78348148345163
+        },
+        {
+          "name": "message-bus",
+          "display": "message-bus",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.845644670846862,
+          "byteMean": 249.4991485001813,
+          "seed": 20661706,
+          "incOffset": 153,
+          "incDur": 1567,
+          "incPeak": 16.059422928387267
+        },
+        {
+          "name": "report-svc",
+          "display": "report-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.7682311028583384,
+          "byteMean": 123.70763000960953,
+          "seed": 20661804,
+          "incOffset": 101,
+          "incDur": 1201,
+          "incPeak": 5.203660234856719
+        },
+        {
+          "name": "cron",
+          "display": "cron",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.4069035092811069,
+          "byteMean": 122.33053638570352,
+          "seed": 20661902,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "systemd-resolved",
+          "display": "systemd-resolved",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.3924456264421856,
+          "byteMean": 122.0027181420201,
+          "seed": 20662000,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "kubelet",
+          "display": "kubelet",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.3330671121327924,
+          "byteMean": 144.6215849716446,
+          "seed": 20662098,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "search-api",
+          "display": "search-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.3682397815017984,
+          "byteMean": 189.9616335407272,
+          "seed": 20662293,
+          "incOffset": 120,
+          "incDur": 900,
+          "incPeak": 4.104719344505395
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-06",
+        "hostname": "host-e-06",
+        "role": "worker",
+        "zone": "cn-east-2",
+        "profile": "standard",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 23622320128,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        },
+        "rebootsSec": [
+          43200
+        ]
+      },
+      "services": [
+        {
+          "name": "inventory-svc",
+          "display": "inventory-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.4742767166987187,
+          "byteMean": 226.34105322658664,
+          "seed": 20761219,
+          "incOffset": 62,
+          "incDur": 1105,
+          "incPeak": 2398.412452299899
+        },
+        {
+          "name": "api-gateway",
+          "display": "api-gateway",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.3950992247399963,
+          "byteMean": 180.1808452840558,
+          "seed": 20761317,
+          "incOffset": 18,
+          "incDur": 1321,
+          "incPeak": 8.708108314515437
+        },
+        {
+          "name": "sync-worker",
+          "display": "sync-worker",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 40.17989383871339,
+          "byteMean": 196.07820948205222,
+          "seed": 20761415,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "log-shipper",
+          "display": "log-shipper",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 11.97543012213379,
+          "byteMean": 122.56019862397322,
+          "seed": 20761513,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "notify-svc",
+          "display": "notify-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.201967633847985,
+          "byteMean": 229.43014744019388,
+          "seed": 20761611,
+          "incOffset": 275,
+          "incDur": 1754,
+          "incPeak": 20.31637434076127
+        },
+        {
+          "name": "scheduler",
+          "display": "scheduler",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.1282854615936553,
+          "byteMean": 232.1105818514606,
+          "seed": 20761709,
+          "incOffset": 169,
+          "incDur": 841,
+          "incPeak": 6.290104358784973
+        },
+        {
+          "name": "worker-pool",
+          "display": "worker-pool",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.0807970099521795,
+          "byteMean": 212.79204119326963,
+          "seed": 20761807,
+          "incOffset": 89,
+          "incDur": 859,
+          "incPeak": 3.3272787808252393
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.19804371106477822,
+          "byteMean": 121.21247928068456,
+          "seed": 20761905,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.3935856806622413,
+          "byteMean": 112.61665970224806,
+          "seed": 20762003,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.4494082777200142,
+          "byteMean": 97.38510496669066,
+          "seed": 20762101,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-07",
+        "hostname": "host-s-07",
+        "role": "api",
+        "zone": "cn-south-1",
+        "profile": "tiny-disk",
+        "volumeBytes": 21474836480,
+        "otherUsedBytes": 19864223744,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 134217728,
+            "segmentMaxBytes": 16777216,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "payment-svc",
+          "display": "payment-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.7857878445276927,
+          "byteMean": 216.37138984838964,
+          "seed": 20861222,
+          "incOffset": 70,
+          "incDur": 1003,
+          "incPeak": 2497.9290395358316
+        },
+        {
+          "name": "inventory-svc",
+          "display": "inventory-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 2.0569827997220096,
+          "byteMean": 225.0016773435002,
+          "seed": 20861320,
+          "incOffset": 164,
+          "incDur": 663,
+          "incPeak": 10.012691265103925
+        },
+        {
+          "name": "audit-log",
+          "display": "audit-log",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 30.171559779904666,
+          "byteMean": 194.01547966936636,
+          "seed": 20861418,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "kafka-consumer",
+          "display": "kafka-consumer",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 38.9279223282102,
+          "byteMean": 162.46801333746424,
+          "seed": 20861516,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cart-api",
+          "display": "cart-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.941618859324402,
+          "byteMean": 151.9521575479175,
+          "seed": 20861614,
+          "incOffset": 175,
+          "incDur": 1138,
+          "incPeak": 5.845054619262885
+        },
+        {
+          "name": "notify-svc",
+          "display": "notify-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.30872316934264,
+          "byteMean": 158.08238770830692,
+          "seed": 20861712,
+          "incOffset": 9,
+          "incDur": 1648,
+          "incPeak": 6.779168746123879
+        },
+        {
+          "name": "scheduler",
+          "display": "scheduler",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.840405976353092,
+          "byteMean": 170.3520410739853,
+          "seed": 20861810,
+          "incOffset": 141,
+          "incDur": 785,
+          "incPeak": 11.39099220437448
+        },
+        {
+          "name": "systemd-resolved",
+          "display": "systemd-resolved",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.3103114646107933,
+          "byteMean": 143.38125733285827,
+          "seed": 20861908,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "kubelet",
+          "display": "kubelet",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.11078156190555966,
+          "byteMean": 101.71661249585236,
+          "seed": 20862006,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.0462641339694045,
+          "byteMean": 87.7177240121973,
+          "seed": 20862104,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "fallback-svc",
+          "display": "fallback-svc",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 1.4782634196566402,
+          "byteMean": 274.44990213605115,
+          "seed": 20862202,
+          "incOffset": 190,
+          "incDur": 828,
+          "incPeak": 1378.8030841394489
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-08",
+        "hostname": "host-a-08",
+        "role": "batch",
+        "zone": "ap-southeast-1",
+        "profile": "tight-limit",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 38654705664,
+        "defaultLimit": {
+          "intervalSec": 10,
+          "burst": 120
+        },
+        "serviceLimits": {
+          "nginx-access": {
+            "intervalSec": 10,
+            "burst": 40
+          }
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 1073741824,
+            "segmentMaxBytes": 33554432,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "settlement-svc",
+          "display": "settlement-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 0.673944153281384,
+          "byteMean": 231.2446769278804,
+          "seed": 20961225,
+          "incOffset": 38,
+          "incDur": 1329,
+          "incPeak": 1451.857255682943
+        },
+        {
+          "name": "payment-svc",
+          "display": "payment-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 2.2268537482270525,
+          "byteMean": 199.0033582142472,
+          "seed": 20961323,
+          "incOffset": 91,
+          "incDur": 1165,
+          "incPeak": 12.837214735129749
+        },
+        {
+          "name": "log-shipper",
+          "display": "log-shipper",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 36.47590345119737,
+          "byteMean": 161.27120668672924,
+          "seed": 20961421,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "node-exporter",
+          "display": "node-exporter",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 35.87720176915464,
+          "byteMean": 187.67004761371504,
+          "seed": 20961519,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "search-api",
+          "display": "search-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.3845410412159755,
+          "byteMean": 193.80599622200987,
+          "seed": 20961617,
+          "incOffset": 55,
+          "incDur": 632,
+          "incPeak": 11.754868938867306
+        },
+        {
+          "name": "cart-api",
+          "display": "cart-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.534447241873396,
+          "byteMean": 123.15037409138704,
+          "seed": 20961715,
+          "incOffset": 49,
+          "incDur": 1693,
+          "incPeak": 19.92117884029935
+        },
+        {
+          "name": "notify-svc",
+          "display": "notify-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.9848038213435553,
+          "byteMean": 144.62484347535104,
+          "seed": 20961813,
+          "incOffset": 106,
+          "incDur": 969,
+          "incPeak": 12.7045899451976
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.3880603263018758,
+          "byteMean": 121.87979841032822,
+          "seed": 20961911,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.039256624503978974,
+          "byteMean": 89.23618380504347,
+          "seed": 20962009,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cron",
+          "display": "cron",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.4710565087849728,
+          "byteMean": 109.80849422327827,
+          "seed": 20962107,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-09",
+        "hostname": "host-n-09",
+        "role": "api",
+        "zone": "cn-north-1",
+        "profile": "standard",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 30064771072,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "settlement-svc",
+          "display": "settlement-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 0.9892703680475247,
+          "byteMean": 287.80533567210244,
+          "seed": 21061228,
+          "incOffset": 56,
+          "incDur": 1821,
+          "incPeak": 2039.9563183037988
+        },
+        {
+          "name": "payment-svc",
+          "display": "payment-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 0.6446915019691408,
+          "byteMean": 221.65376226381386,
+          "seed": 21061326,
+          "incOffset": 185,
+          "incDur": 811,
+          "incPeak": 3.2044496411088064
+        },
+        {
+          "name": "log-shipper",
+          "display": "log-shipper",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 44.576541812165104,
+          "byteMean": 165.49882275364627,
+          "seed": 21061424,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "node-exporter",
+          "display": "node-exporter",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 23.655990201668203,
+          "byteMean": 122.53648759844548,
+          "seed": 21061522,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "search-api",
+          "display": "search-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.5530295337564284,
+          "byteMean": 167.0379151610519,
+          "seed": 21061620,
+          "incOffset": 206,
+          "incDur": 822,
+          "incPeak": 21.13811310793167
+        },
+        {
+          "name": "cart-api",
+          "display": "cart-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.884240111182383,
+          "byteMean": 181.62893366380356,
+          "seed": 21061718,
+          "incOffset": 282,
+          "incDur": 1418,
+          "incPeak": 19.93381225118848
+        },
+        {
+          "name": "notify-svc",
+          "display": "notify-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 0.6157422973806779,
+          "byteMean": 239.1277509107679,
+          "seed": 21061816,
+          "incOffset": 250,
+          "incDur": 656,
+          "incPeak": 2.422938817845419
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.4062526367641557,
+          "byteMean": 145.39529675059524,
+          "seed": 21061914,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.17235988756892343,
+          "byteMean": 113.89033261944054,
+          "seed": 21062012,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cron",
+          "display": "cron",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.1764476793131452,
+          "byteMean": 150.72924590614605,
+          "seed": 21062110,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "worker-pool",
+          "display": "worker-pool",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.780190749140684,
+          "byteMean": 149.3459908134507,
+          "seed": 21062305,
+          "incOffset": 120,
+          "incDur": 900,
+          "incPeak": 5.3405722474220525
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-10",
+        "hostname": "host-e-10",
+        "role": "user",
+        "zone": "cn-east-2",
+        "profile": "tiny-disk",
+        "volumeBytes": 53687091200,
+        "otherUsedBytes": 8589934592,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 100663296,
+            "segmentMaxBytes": 16777216,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "user-svc",
+          "display": "user-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 0.6529342783649583,
+          "byteMean": 235.44072413410439,
+          "seed": 21161231,
+          "incOffset": 26,
+          "incDur": 1518,
+          "incPeak": 1710.3311280958383
+        },
+        {
+          "name": "settlement-svc",
+          "display": "settlement-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.8651446248345773,
+          "byteMean": 191.8360531564471,
+          "seed": 21161329,
+          "incOffset": 114,
+          "incDur": 1446,
+          "incPeak": 10.800070581932085
+        },
+        {
+          "name": "kafka-consumer",
+          "display": "kafka-consumer",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 42.175305513533615,
+          "byteMean": 114.83769893480674,
+          "seed": 21161427,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cache-warm",
+          "display": "cache-warm",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 10.072151629380535,
+          "byteMean": 152.5734355289319,
+          "seed": 21161525,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "product-api",
+          "display": "product-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.9927994773483468,
+          "byteMean": 161.09094983123887,
+          "seed": 21161623,
+          "incOffset": 41,
+          "incDur": 1359,
+          "incPeak": 6.99569733885467
+        },
+        {
+          "name": "search-api",
+          "display": "search-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 0.6778176201596817,
+          "byteMean": 247.8136262813653,
+          "seed": 21161721,
+          "incOffset": 199,
+          "incDur": 1793,
+          "incPeak": 3.4269550166314136
+        },
+        {
+          "name": "cart-api",
+          "display": "cart-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.5906386622500706,
+          "byteMean": 210.01662168516626,
+          "seed": 21161819,
+          "incOffset": 11,
+          "incDur": 1617,
+          "incPeak": 7.451054748340519
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.05336518932167077,
+          "byteMean": 144.4447500481035,
+          "seed": 21161917,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.47668072503884484,
+          "byteMean": 93.30564790154934,
+          "seed": 21162015,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.4623685423584404,
+          "byteMean": 122.98099833796803,
+          "seed": 21162113,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "dead-letter-processor",
+          "display": "dead-letter-processor",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 1.6517208259216933,
+          "byteMean": 247.3505124442501,
+          "seed": 21162211,
+          "incOffset": 202,
+          "incDur": 1075,
+          "incPeak": 1478.5642809701644
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-11",
+        "hostname": "host-s-11",
+        "role": "worker",
+        "zone": "cn-south-1",
+        "profile": "hardened",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 44023414784,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          },
+          {
+            "id": "critical",
+            "name": "critical services (dedicated)",
+            "backend": "disk",
+            "path": "/var/log/logd/critical",
+            "maxUseBytes": 4294967296,
+            "segmentMaxBytes": 67108864,
+            "services": [
+              "inventory-svc",
+              "api-gateway"
+            ]
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 8000,
+          "burstEvents": 16000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "inventory-svc",
+          "display": "inventory-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.6697848680402494,
+          "byteMean": 225.3836889066501,
+          "seed": 21261234,
+          "incOffset": 106,
+          "incDur": 1862,
+          "incPeak": 2419.5487208945938
+        },
+        {
+          "name": "api-gateway",
+          "display": "api-gateway",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.2606470168373543,
+          "byteMean": 195.48851799873123,
+          "seed": 21261332,
+          "incOffset": 119,
+          "incDur": 1440,
+          "incPeak": 5.91804041691626
+        },
+        {
+          "name": "sync-worker",
+          "display": "sync-worker",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 8.795710795827395,
+          "byteMean": 200.82286827069004,
+          "seed": 21261430,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "log-shipper",
+          "display": "log-shipper",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 35.03061244536565,
+          "byteMean": 168.6012633995717,
+          "seed": 21261528,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "notify-svc",
+          "display": "notify-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.7178479019323527,
+          "byteMean": 142.14952953933346,
+          "seed": 21261626,
+          "incOffset": 199,
+          "incDur": 964,
+          "incPeak": 9.808103668750713
+        },
+        {
+          "name": "scheduler",
+          "display": "scheduler",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.8784564929184204,
+          "byteMean": 195.02314266138146,
+          "seed": 21261724,
+          "incOffset": 228,
+          "incDur": 1193,
+          "incPeak": 8.309611173909072
+        },
+        {
+          "name": "worker-pool",
+          "display": "worker-pool",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.7079106372436526,
+          "byteMean": 165.2229282041254,
+          "seed": 21261822,
+          "incOffset": 197,
+          "incDur": 1752,
+          "incPeak": 10.625665784930185
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.08119961964349254,
+          "byteMean": 123.54644376775846,
+          "seed": 21261920,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.47397064003679507,
+          "byteMean": 154.1174399123492,
+          "seed": 21262018,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.09695147249341858,
+          "byteMean": 118.95333257311398,
+          "seed": 21262116,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-12",
+        "hostname": "host-a-12",
+        "role": "user",
+        "zone": "ap-southeast-1",
+        "profile": "tight-limit",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 44023414784,
+        "defaultLimit": {
+          "intervalSec": 60,
+          "burst": 300
+        },
+        "serviceLimits": {
+          "nginx-access": {
+            "intervalSec": 10,
+            "burst": 40
+          }
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 1073741824,
+            "segmentMaxBytes": 33554432,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "checkout-svc",
+          "display": "checkout-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.8023208606900443,
+          "byteMean": 291.04155746002107,
+          "seed": 21361237,
+          "incOffset": 129,
+          "incDur": 1525,
+          "incPeak": 5817.600990463739
+        },
+        {
+          "name": "order-svc",
+          "display": "order-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 2.43989369131834,
+          "byteMean": 172.7581432665065,
+          "seed": 21361335,
+          "incOffset": 108,
+          "incDur": 1382,
+          "incPeak": 11.42945899726339
+        },
+        {
+          "name": "cache-warm",
+          "display": "cache-warm",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 41.76040422825331,
+          "byteMean": 214.14206966091902,
+          "seed": 21361433,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "metrics-collector",
+          "display": "metrics-collector",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 15.062370404916756,
+          "byteMean": 179.0092967316687,
+          "seed": 21361531,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "db-writer",
+          "display": "db-writer",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.5334710727865586,
+          "byteMean": 219.6481064891097,
+          "seed": 21361629,
+          "incOffset": 135,
+          "incDur": 737,
+          "incPeak": 10.05867960945037
+        },
+        {
+          "name": "cache-proxy",
+          "display": "cache-proxy",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.416288297829445,
+          "byteMean": 175.90393283855977,
+          "seed": 21361727,
+          "incOffset": 222,
+          "incDur": 1571,
+          "incPeak": 12.061276205452232
+        },
+        {
+          "name": "message-bus",
+          "display": "message-bus",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 0.9508007533666856,
+          "byteMean": 159.59641059529946,
+          "seed": 21361825,
+          "incOffset": 35,
+          "incDur": 1380,
+          "incPeak": 4.708596154087435
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.4716503613011544,
+          "byteMean": 89.43677886565776,
+          "seed": 21361923,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.13434667412054802,
+          "byteMean": 152.9011239760117,
+          "seed": 21362021,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.3253603732084392,
+          "byteMean": 148.1196225255653,
+          "seed": 21362119,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-13",
+        "hostname": "host-n-13",
+        "role": "batch",
+        "zone": "cn-north-1",
+        "profile": "tight-limit",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 37580963840,
+        "defaultLimit": {
+          "intervalSec": 60,
+          "burst": 300
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 1073741824,
+            "segmentMaxBytes": 33554432,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "order-svc",
+          "display": "order-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.9795362043845124,
+          "byteMean": 285.4535342048757,
+          "seed": 21461240,
+          "incOffset": 34,
+          "incDur": 1756,
+          "incPeak": 2170.8871043634854
+        },
+        {
+          "name": "user-svc",
+          "display": "user-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.9579574526863712,
+          "byteMean": 235.15736097966035,
+          "seed": 21461338,
+          "incOffset": 90,
+          "incDur": 605,
+          "incPeak": 14.455934444193673
+        },
+        {
+          "name": "node-exporter",
+          "display": "node-exporter",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 34.32747219328986,
+          "byteMean": 161.5005284035834,
+          "seed": 21461436,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "nginx-access",
+          "display": "nginx-access",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 40.39738622773331,
+          "byteMean": 170.98207853613718,
+          "seed": 21461534,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "search-api",
+          "display": "search-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.291328941103456,
+          "byteMean": 248.29970059547927,
+          "seed": 21461632,
+          "incOffset": 218,
+          "incDur": 929,
+          "incPeak": 5.866520906843544
+        },
+        {
+          "name": "cart-api",
+          "display": "cart-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.013456161797419,
+          "byteMean": 231.58547757257068,
+          "seed": 21461730,
+          "incOffset": 159,
+          "incDur": 903,
+          "incPeak": 23.531008322000993
+        },
+        {
+          "name": "notify-svc",
+          "display": "notify-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.9280311458608628,
+          "byteMean": 172.60549663461683,
+          "seed": 21461828,
+          "incOffset": 16,
+          "incDur": 949,
+          "incPeak": 10.255013591599578
+        },
+        {
+          "name": "cron",
+          "display": "cron",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.12196763385081037,
+          "byteMean": 125.50678023759063,
+          "seed": 21461926,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "systemd-resolved",
+          "display": "systemd-resolved",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.1339028349023175,
+          "byteMean": 95.33894129885482,
+          "seed": 21462024,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "kubelet",
+          "display": "kubelet",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.38930847522315803,
+          "byteMean": 158.9187190755663,
+          "seed": 21462122,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "retry-worker",
+          "display": "retry-worker",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 1.2518204529096153,
+          "byteMean": 277.26214445640005,
+          "seed": 21462220,
+          "incOffset": 167,
+          "incDur": 1121,
+          "incPeak": 628.7344595710036
+        },
+        {
+          "name": "report-svc",
+          "display": "report-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.3736516696781598,
+          "byteMean": 227.6166087624293,
+          "seed": 21462318,
+          "incOffset": 120,
+          "incDur": 900,
+          "incPeak": 7.120955009034479
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-14",
+        "hostname": "host-e-14",
+        "role": "api",
+        "zone": "cn-east-2",
+        "profile": "standard",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 41875931136,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "auth-svc",
+          "display": "auth-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.0111509316731577,
+          "byteMean": 291.020208031361,
+          "seed": 21561243,
+          "incOffset": 81,
+          "incDur": 1876,
+          "incPeak": 3456.19590137981
+        },
+        {
+          "name": "checkout-svc",
+          "display": "checkout-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 2.1155097525177493,
+          "byteMean": 242.36068592608825,
+          "seed": 21561341,
+          "incOffset": 45,
+          "incDur": 676,
+          "incPeak": 15.623012731035496
+        },
+        {
+          "name": "nginx-access",
+          "display": "nginx-access",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 21.553950274703883,
+          "byteMean": 175.62540135311633,
+          "seed": 21561439,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "sync-worker",
+          "display": "sync-worker",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 47.51966778310779,
+          "byteMean": 146.53967101977364,
+          "seed": 21561537,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "worker-pool",
+          "display": "worker-pool",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.73139781641007,
+          "byteMean": 219.39828849271694,
+          "seed": 21561635,
+          "incOffset": 103,
+          "incDur": 1723,
+          "incPeak": 15.136425271157735
+        },
+        {
+          "name": "db-writer",
+          "display": "db-writer",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.396702633570219,
+          "byteMean": 211.2021682587517,
+          "seed": 21561733,
+          "incOffset": 138,
+          "incDur": 1353,
+          "incPeak": 14.679239458569395
+        },
+        {
+          "name": "cache-proxy",
+          "display": "cache-proxy",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.175118210322975,
+          "byteMean": 194.54485667693967,
+          "seed": 21561831,
+          "incOffset": 35,
+          "incDur": 1729,
+          "incPeak": 11.772751993962535
+        },
+        {
+          "name": "kubelet",
+          "display": "kubelet",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.42279736105260796,
+          "byteMean": 87.37690817243116,
+          "seed": 21561929,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.13079562956601956,
+          "byteMean": 82.7833674612242,
+          "seed": 21562027,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.12592135899826307,
+          "byteMean": 150.7094034895341,
+          "seed": 21562125,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-15",
+        "hostname": "host-s-15",
+        "role": "api",
+        "zone": "cn-south-1",
+        "profile": "mixed-bad",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 28991029248,
+        "defaultLimit": {
+          "intervalSec": 10,
+          "burst": 80
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 134217728,
+            "segmentMaxBytes": 16777216,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 200,
+          "burstEvents": 400,
+          "queueMaxEvents": 10000
+        }
+      },
+      "services": [
+        {
+          "name": "checkout-svc",
+          "display": "checkout-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.4970237637776718,
+          "byteMean": 293.3209396920495,
+          "seed": 21661246,
+          "incOffset": 111,
+          "incDur": 2387,
+          "incPeak": 3524.311004054938
+        },
+        {
+          "name": "order-svc",
+          "display": "order-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 0.6358497202355022,
+          "byteMean": 186.3890734688353,
+          "seed": 21661344,
+          "incOffset": 167,
+          "incDur": 1446,
+          "incPeak": 3.582477836347982
+        },
+        {
+          "name": "cache-warm",
+          "display": "cache-warm",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 33.63990201095442,
+          "byteMean": 142.90632537659982,
+          "seed": 21661442,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "metrics-collector",
+          "display": "metrics-collector",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 14.262163233453606,
+          "byteMean": 156.92166095818223,
+          "seed": 21661540,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cart-api",
+          "display": "cart-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.4389953298999316,
+          "byteMean": 245.11154570707563,
+          "seed": 21661638,
+          "incOffset": 85,
+          "incDur": 1743,
+          "incPeak": 14.514871505543278
+        },
+        {
+          "name": "notify-svc",
+          "display": "notify-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.5294578482801784,
+          "byteMean": 197.90022313439667,
+          "seed": 21661736,
+          "incOffset": 228,
+          "incDur": 1086,
+          "incPeak": 10.628004786804103
+        },
+        {
+          "name": "scheduler",
+          "display": "scheduler",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.2505884232067157,
+          "byteMean": 208.41625794450752,
+          "seed": 21661834,
+          "incOffset": 218,
+          "incDur": 1156,
+          "incPeak": 5.257162975258336
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.1296529938652574,
+          "byteMean": 136.01531661303827,
+          "seed": 21661932,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.30534360671509536,
+          "byteMean": 82.86031150252803,
+          "seed": 21662030,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.23402487702693903,
+          "byteMean": 90.4333758578102,
+          "seed": 21662128,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "fallback-svc",
+          "display": "fallback-svc",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 1.638577939977769,
+          "byteMean": 197.07223383341847,
+          "seed": 21662226,
+          "incOffset": 200,
+          "incDur": 608,
+          "incPeak": 1047.5800685968943
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-16",
+        "hostname": "host-a-16",
+        "role": "worker",
+        "zone": "ap-southeast-1",
+        "profile": "tiny-disk",
+        "volumeBytes": 53687091200,
+        "otherUsedBytes": 13958643712,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 100663296,
+            "segmentMaxBytes": 16777216,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "settlement-svc",
+          "display": "settlement-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.7077661933401604,
+          "byteMean": 290.2466500062196,
+          "seed": 21761249,
+          "incOffset": 142,
+          "incDur": 2259,
+          "incPeak": 2168.8205439153226
+        },
+        {
+          "name": "payment-svc",
+          "display": "payment-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.6854326471823562,
+          "byteMean": 215.0071180714534,
+          "seed": 21761347,
+          "incOffset": 145,
+          "incDur": 1492,
+          "incPeak": 10.714022645935703
+        },
+        {
+          "name": "log-shipper",
+          "display": "log-shipper",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 20.732392195531972,
+          "byteMean": 188.3413817926533,
+          "seed": 21761445,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "node-exporter",
+          "display": "node-exporter",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 38.34811475199064,
+          "byteMean": 207.73195929969128,
+          "seed": 21761543,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "worker-pool",
+          "display": "worker-pool",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.49204510480462,
+          "byteMean": 184.52126279883475,
+          "seed": 21761641,
+          "incOffset": 185,
+          "incDur": 1577,
+          "incPeak": 6.405190818102338
+        },
+        {
+          "name": "db-writer",
+          "display": "db-writer",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.8610818330286234,
+          "byteMean": 213.70378055556228,
+          "seed": 21761739,
+          "incOffset": 215,
+          "incDur": 1383,
+          "incPeak": 6.717811283316229
+        },
+        {
+          "name": "cache-proxy",
+          "display": "cache-proxy",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.4988500865146634,
+          "byteMean": 145.8981502556692,
+          "seed": 21761837,
+          "incOffset": 70,
+          "incDur": 724,
+          "incPeak": 7.270630678103838
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.12547588704078702,
+          "byteMean": 106.03962522443877,
+          "seed": 21761935,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.46973068245510247,
+          "byteMean": 122.9737026963157,
+          "seed": 21762033,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cron",
+          "display": "cron",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.29705408050857035,
+          "byteMean": 134.28130406599337,
+          "seed": 21762131,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "timeout-scanner",
+          "display": "timeout-scanner",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 1.3361157365939413,
+          "byteMean": 218.89477314665822,
+          "seed": 21762229,
+          "incOffset": 197,
+          "incDur": 509,
+          "incPeak": 1267.5582173999424
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-17",
+        "hostname": "host-n-17",
+        "role": "gateway",
+        "zone": "cn-north-1",
+        "profile": "hardened",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 45097156608,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          },
+          {
+            "id": "critical",
+            "name": "critical services (dedicated)",
+            "backend": "disk",
+            "path": "/var/log/logd/critical",
+            "maxUseBytes": 4294967296,
+            "segmentMaxBytes": 67108864,
+            "services": [
+              "api-gateway",
+              "auth-svc"
+            ]
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 8000,
+          "burstEvents": 16000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "api-gateway",
+          "display": "api-gateway",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.9492653468412409,
+          "byteMean": 293.0688332182305,
+          "seed": 21861252,
+          "incOffset": 18,
+          "incDur": 1697,
+          "incPeak": 2463.0428302791015
+        },
+        {
+          "name": "auth-svc",
+          "display": "auth-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.675638082612466,
+          "byteMean": 212.49473107126252,
+          "seed": 21861350,
+          "incOffset": 1,
+          "incDur": 1080,
+          "incPeak": 8.909391631699052
+        },
+        {
+          "name": "metrics-collector",
+          "display": "metrics-collector",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 40.3849706283462,
+          "byteMean": 116.00316111309772,
+          "seed": 21861448,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "audit-log",
+          "display": "audit-log",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 23.235589709946375,
+          "byteMean": 132.76098286934138,
+          "seed": 21861546,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "message-bus",
+          "display": "message-bus",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 0.8222966900037741,
+          "byteMean": 157.69100449410905,
+          "seed": 21861644,
+          "incOffset": 250,
+          "incDur": 1485,
+          "incPeak": 2.424411744117944
+        },
+        {
+          "name": "report-svc",
+          "display": "report-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.706253361939466,
+          "byteMean": 166.59544695613513,
+          "seed": 21861742,
+          "incOffset": 155,
+          "incDur": 680,
+          "incPeak": 12.44381073609807
+        },
+        {
+          "name": "product-api",
+          "display": "product-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 0.9843113109713932,
+          "byteMean": 154.2934808839884,
+          "seed": 21861840,
+          "incOffset": 28,
+          "incDur": 660,
+          "incPeak": 5.694378498391717
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.10628065723005181,
+          "byteMean": 159.2165039133581,
+          "seed": 21861938,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cron",
+          "display": "cron",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.1458729545433722,
+          "byteMean": 134.13631935174652,
+          "seed": 21862036,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "systemd-resolved",
+          "display": "systemd-resolved",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.2638198235445658,
+          "byteMean": 82.66471683998286,
+          "seed": 21862134,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "notify-svc",
+          "display": "notify-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.282972374528427,
+          "byteMean": 152.60991498461436,
+          "seed": 21862329,
+          "incOffset": 120,
+          "incDur": 900,
+          "incPeak": 9.84891712358528
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-18",
+        "hostname": "host-e-18",
+        "role": "api-edge",
+        "zone": "cn-east-2",
+        "profile": "memory-box",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 42949672960,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "volatile",
+            "name": "tmpfs runtime journal",
+            "backend": "memory",
+            "path": "/run/log/logd",
+            "maxUseBytes": 134217728,
+            "segmentMaxBytes": 8388608,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 50000
+        },
+        "rebootsSec": [
+          21600
+        ]
+      },
+      "services": [
+        {
+          "name": "payment-svc",
+          "display": "payment-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.5205548639171858,
+          "byteMean": 294.2353795691726,
+          "seed": 21961255,
+          "incOffset": 154,
+          "incDur": 1843,
+          "incPeak": 2578.500785459537
+        },
+        {
+          "name": "inventory-svc",
+          "display": "inventory-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 2.174206272477712,
+          "byteMean": 204.54349855800436,
+          "seed": 21961353,
+          "incOffset": 192,
+          "incDur": 884,
+          "incPeak": 12.585064079087148
+        },
+        {
+          "name": "audit-log",
+          "display": "audit-log",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 27.622501632971087,
+          "byteMean": 184.25578496907232,
+          "seed": 21961451,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "kafka-consumer",
+          "display": "kafka-consumer",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 45.327507335493884,
+          "byteMean": 201.6964619174382,
+          "seed": 21961549,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cart-api",
+          "display": "cart-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.03462310719693,
+          "byteMean": 158.00385492640922,
+          "seed": 21961647,
+          "incOffset": 244,
+          "incDur": 1748,
+          "incPeak": 11.605008045742368
+        },
+        {
+          "name": "notify-svc",
+          "display": "notify-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.602656102587421,
+          "byteMean": 211.3150666494929,
+          "seed": 21961745,
+          "incOffset": 159,
+          "incDur": 652,
+          "incPeak": 13.037708158681022
+        },
+        {
+          "name": "scheduler",
+          "display": "scheduler",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.7479793360447682,
+          "byteMean": 202.39462503583366,
+          "seed": 21961843,
+          "incOffset": 155,
+          "incDur": 950,
+          "incPeak": 5.431450020516
+        },
+        {
+          "name": "systemd-resolved",
+          "display": "systemd-resolved",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.06946876362456127,
+          "byteMean": 127.77189876724756,
+          "seed": 21961941,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "kubelet",
+          "display": "kubelet",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.346486577718776,
+          "byteMean": 157.71397426908166,
+          "seed": 21962039,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.2952995079832634,
+          "byteMean": 125.77413167966262,
+          "seed": 21962137,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-19",
+        "hostname": "host-s-19",
+        "role": "gateway-edge",
+        "zone": "cn-south-1",
+        "profile": "memory-box",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 30064771072,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "volatile",
+            "name": "tmpfs runtime journal",
+            "backend": "memory",
+            "path": "/run/log/logd",
+            "maxUseBytes": 134217728,
+            "segmentMaxBytes": 8388608,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 50000
+        },
+        "rebootsSec": [
+          43200
+        ]
+      },
+      "services": [
+        {
+          "name": "user-svc",
+          "display": "user-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 0.6885356033505711,
+          "byteMean": 225.10818936681744,
+          "seed": 22061258,
+          "incOffset": 27,
+          "incDur": 910,
+          "incPeak": 3573.9602263880265
+        },
+        {
+          "name": "settlement-svc",
+          "display": "settlement-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.2785382434383996,
+          "byteMean": 234.3620615870576,
+          "seed": 22061356,
+          "incOffset": 77,
+          "incDur": 1266,
+          "incPeak": 7.772883729733929
+        },
+        {
+          "name": "kafka-consumer",
+          "display": "kafka-consumer",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 42.507582133564256,
+          "byteMean": 168.42847364591643,
+          "seed": 22061454,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cache-warm",
+          "display": "cache-warm",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 26.258895756602577,
+          "byteMean": 132.2919699811539,
+          "seed": 22061552,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "db-writer",
+          "display": "db-writer",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.5197255949512627,
+          "byteMean": 121.99185214966577,
+          "seed": 22061650,
+          "incOffset": 281,
+          "incDur": 1130,
+          "incPeak": 12.150501352076231
+        },
+        {
+          "name": "cache-proxy",
+          "display": "cache-proxy",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.0664190413419368,
+          "byteMean": 182.8598571425439,
+          "seed": 22061748,
+          "incOffset": 261,
+          "incDur": 998,
+          "incPeak": 14.043587149729852
+        },
+        {
+          "name": "message-bus",
+          "display": "message-bus",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.4958927715415986,
+          "byteMean": 242.58441772311997,
+          "seed": 22061846,
+          "incOffset": 138,
+          "incDur": 1414,
+          "incPeak": 17.40074154110148
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.45807193141880675,
+          "byteMean": 82.35163716249187,
+          "seed": 22061944,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.3294592676348834,
+          "byteMean": 109.67194114936356,
+          "seed": 22062042,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.15848443861444714,
+          "byteMean": 125.00357240948274,
+          "seed": 22062140,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "fallback-svc",
+          "display": "fallback-svc",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 1.8144611681758172,
+          "byteMean": 200.96254956606617,
+          "seed": 22062238,
+          "incOffset": 167,
+          "incDur": 502,
+          "incPeak": 1190.8443371170222
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-20",
+        "hostname": "host-a-20",
+        "role": "api",
+        "zone": "ap-southeast-1",
+        "profile": "standard",
+        "volumeBytes": 21474836480,
+        "otherUsedBytes": 19864223744,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "auth-svc",
+          "display": "auth-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 0.9997265271038207,
+          "byteMean": 265.5470459570065,
+          "seed": 22161261,
+          "incOffset": 120,
+          "incDur": 1623,
+          "incPeak": 2826.3680321279526
+        },
+        {
+          "name": "checkout-svc",
+          "display": "checkout-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 2.3101422939760683,
+          "byteMean": 151.40988992618398,
+          "seed": 22161359,
+          "incOffset": 205,
+          "incDur": 1056,
+          "incPeak": 10.436296354621172
+        },
+        {
+          "name": "nginx-access",
+          "display": "nginx-access",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 49.4683076569332,
+          "byteMean": 197.82287879875838,
+          "seed": 22161457,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "sync-worker",
+          "display": "sync-worker",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 23.263954818748168,
+          "byteMean": 120.56367704467266,
+          "seed": 22161555,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cache-proxy",
+          "display": "cache-proxy",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.756427695430834,
+          "byteMean": 248.46751746980465,
+          "seed": 22161653,
+          "incOffset": 62,
+          "incDur": 1317,
+          "incPeak": 12.331002515061288
+        },
+        {
+          "name": "message-bus",
+          "display": "message-bus",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.7795435771935597,
+          "byteMean": 205.78486174117253,
+          "seed": 22161751,
+          "incOffset": 209,
+          "incDur": 1434,
+          "incPeak": 4.806163409685099
+        },
+        {
+          "name": "report-svc",
+          "display": "report-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.2401580022575556,
+          "byteMean": 194.88766921890323,
+          "seed": 22161849,
+          "incOffset": 293,
+          "incDur": 765,
+          "incPeak": 3.389289248678874
+        },
+        {
+          "name": "kubelet",
+          "display": "kubelet",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.09181618475784929,
+          "byteMean": 118.03831738061392,
+          "seed": 22161947,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.47470007229336825,
+          "byteMean": 93.27943517394054,
+          "seed": 22162045,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.20402349141494394,
+          "byteMean": 113.28839442018524,
+          "seed": 22162143,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-21",
+        "hostname": "host-n-21",
+        "role": "api",
+        "zone": "cn-north-1",
+        "profile": "tiny-disk",
+        "volumeBytes": 53687091200,
+        "otherUsedBytes": 12884901888,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 201326592,
+            "segmentMaxBytes": 16777216,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "checkout-svc",
+          "display": "checkout-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 0.7977860475401051,
+          "byteMean": 254.21127124776046,
+          "seed": 22261264,
+          "incOffset": 160,
+          "incDur": 2000,
+          "incPeak": 2633.2684232662973
+        },
+        {
+          "name": "order-svc",
+          "display": "order-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.2132926280938932,
+          "byteMean": 237.21590838870233,
+          "seed": 22261362,
+          "incOffset": 234,
+          "incDur": 790,
+          "incPeak": 5.520109559696117
+        },
+        {
+          "name": "cache-warm",
+          "display": "cache-warm",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 37.30289721914737,
+          "byteMean": 161.77673712764292,
+          "seed": 22261460,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "metrics-collector",
+          "display": "metrics-collector",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 33.2227789170602,
+          "byteMean": 149.65893407346456,
+          "seed": 22261558,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cart-api",
+          "display": "cart-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.98619348113193,
+          "byteMean": 159.92227036703596,
+          "seed": 22261656,
+          "incOffset": 145,
+          "incDur": 1428,
+          "incPeak": 10.522455456665382
+        },
+        {
+          "name": "notify-svc",
+          "display": "notify-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.17304841536693,
+          "byteMean": 174.69156288941,
+          "seed": 22261754,
+          "incOffset": 89,
+          "incDur": 1097,
+          "incPeak": 13.085214715702902
+        },
+        {
+          "name": "scheduler",
+          "display": "scheduler",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.235633827358118,
+          "byteMean": 211.66626762491993,
+          "seed": 22261852,
+          "incOffset": 55,
+          "incDur": 938,
+          "incPeak": 19.79974063219165
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.039411612362264356,
+          "byteMean": 123.90113278121936,
+          "seed": 22261950,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.09502141730109147,
+          "byteMean": 122.89080345838948,
+          "seed": 22262048,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.3881667281215869,
+          "byteMean": 113.74260447220306,
+          "seed": 22262146,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cache-proxy",
+          "display": "cache-proxy",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.1230049929419814,
+          "byteMean": 149.5083381759381,
+          "seed": 22262341,
+          "incOffset": 120,
+          "incDur": 900,
+          "incPeak": 6.369014978825945
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-22",
+        "hostname": "host-e-22",
+        "role": "payment",
+        "zone": "cn-east-2",
+        "profile": "tight-limit",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 26843545600,
+        "defaultLimit": {
+          "intervalSec": 60,
+          "burst": 300
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 1073741824,
+            "segmentMaxBytes": 33554432,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "checkout-svc",
+          "display": "checkout-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.8765698318542172,
+          "byteMean": 295.5698587341208,
+          "seed": 22361267,
+          "incOffset": 144,
+          "incDur": 1971,
+          "incPeak": 2144.1988704128335
+        },
+        {
+          "name": "order-svc",
+          "display": "order-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.1556798535763657,
+          "byteMean": 246.78850937885844,
+          "seed": 22361365,
+          "incOffset": 17,
+          "incDur": 1352,
+          "incPeak": 5.761265864700246
+        },
+        {
+          "name": "cache-warm",
+          "display": "cache-warm",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 42.47243392668086,
+          "byteMean": 163.15012223635782,
+          "seed": 22361463,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "metrics-collector",
+          "display": "metrics-collector",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 13.563045445001192,
+          "byteMean": 153.3145865719493,
+          "seed": 22361561,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "scheduler",
+          "display": "scheduler",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.8429220813537395,
+          "byteMean": 151.1005159183676,
+          "seed": 22361659,
+          "incOffset": 229,
+          "incDur": 854,
+          "incPeak": 16.743959848729176
+        },
+        {
+          "name": "worker-pool",
+          "display": "worker-pool",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.4573948762270883,
+          "byteMean": 158.18479047703372,
+          "seed": 22361757,
+          "incOffset": 198,
+          "incDur": 651,
+          "incPeak": 4.4237125805160575
+        },
+        {
+          "name": "db-writer",
+          "display": "db-writer",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.44175085842064,
+          "byteMean": 147.92987357905625,
+          "seed": 22361855,
+          "incOffset": 159,
+          "incDur": 1024,
+          "incPeak": 12.92887430865521
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.4664148823396678,
+          "byteMean": 90.57545511728514,
+          "seed": 22361953,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.03221666689895932,
+          "byteMean": 116.25618147507072,
+          "seed": 22362051,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.04590978882971881,
+          "byteMean": 144.2409444338879,
+          "seed": 22362149,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "dead-letter-processor",
+          "display": "dead-letter-processor",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 1.1618523309699906,
+          "byteMean": 211.41014410414428,
+          "seed": 22362247,
+          "incOffset": 175,
+          "incDur": 719,
+          "incPeak": 517.556403666129
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-23",
+        "hostname": "host-s-23",
+        "role": "web",
+        "zone": "cn-south-1",
+        "profile": "standard",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 40802189312,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "settlement-svc",
+          "display": "settlement-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.4353958895381989,
+          "byteMean": 284.8081997830245,
+          "seed": 22461270,
+          "incOffset": 27,
+          "incDur": 1281,
+          "incPeak": 6499.247701461882
+        },
+        {
+          "name": "payment-svc",
+          "display": "payment-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 0.9012473941479857,
+          "byteMean": 229.08446624894293,
+          "seed": 22461368,
+          "incOffset": 188,
+          "incDur": 769,
+          "incPeak": 5.440267502425613
+        },
+        {
+          "name": "log-shipper",
+          "display": "log-shipper",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 28.80797237444581,
+          "byteMean": 216.86609845856995,
+          "seed": 22461466,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "node-exporter",
+          "display": "node-exporter",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 22.25976371052287,
+          "byteMean": 163.05435855108632,
+          "seed": 22461564,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "worker-pool",
+          "display": "worker-pool",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.5091982986282955,
+          "byteMean": 166.04742736661996,
+          "seed": 22461662,
+          "incOffset": 54,
+          "incDur": 1525,
+          "incPeak": 12.59626834485268
+        },
+        {
+          "name": "db-writer",
+          "display": "db-writer",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.934843949063679,
+          "byteMean": 132.7109535626737,
+          "seed": 22461760,
+          "incOffset": 129,
+          "incDur": 1641,
+          "incPeak": 13.784140922526872
+        },
+        {
+          "name": "cache-proxy",
+          "display": "cache-proxy",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.1667986842862503,
+          "byteMean": 166.78892716855663,
+          "seed": 22461858,
+          "incOffset": 271,
+          "incDur": 926,
+          "incPeak": 5.691754439867485
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.2641104300238013,
+          "byteMean": 83.07756295914338,
+          "seed": 22461956,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.07788165696409252,
+          "byteMean": 100.56317474522739,
+          "seed": 22462054,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cron",
+          "display": "cron",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.3283902980124533,
+          "byteMean": 109.14998753791677,
+          "seed": 22462152,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-24",
+        "hostname": "host-a-24",
+        "role": "worker",
+        "zone": "ap-southeast-1",
+        "profile": "hardened",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 42949672960,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          },
+          {
+            "id": "critical",
+            "name": "critical services (dedicated)",
+            "backend": "disk",
+            "path": "/var/log/logd/critical",
+            "maxUseBytes": 4294967296,
+            "segmentMaxBytes": 67108864,
+            "services": [
+              "api-gateway",
+              "auth-svc"
+            ]
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 8000,
+          "burstEvents": 16000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "api-gateway",
+          "display": "api-gateway",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 0.724290819306143,
+          "byteMean": 291.36857421535274,
+          "seed": 22561273,
+          "incOffset": 174,
+          "incDur": 1804,
+          "incPeak": 3408.6427487341484
+        },
+        {
+          "name": "auth-svc",
+          "display": "auth-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.867918797444925,
+          "byteMean": 194.36263915380903,
+          "seed": 22561371,
+          "incOffset": 1,
+          "incDur": 1014,
+          "incPeak": 7.883108752419663
+        },
+        {
+          "name": "metrics-collector",
+          "display": "metrics-collector",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 17.80696323824881,
+          "byteMean": 128.8403080797906,
+          "seed": 22561469,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "audit-log",
+          "display": "audit-log",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 39.54829198964916,
+          "byteMean": 210.41749932092452,
+          "seed": 22561567,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "product-api",
+          "display": "product-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.4651001043740441,
+          "byteMean": 227.94272886179888,
+          "seed": 22561665,
+          "incOffset": 22,
+          "incDur": 973,
+          "incPeak": 6.880063532699022
+        },
+        {
+          "name": "search-api",
+          "display": "search-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.1496431446391338,
+          "byteMean": 245.09176068479377,
+          "seed": 22561763,
+          "incOffset": 178,
+          "incDur": 672,
+          "incPeak": 8.088400296408244
+        },
+        {
+          "name": "cart-api",
+          "display": "cart-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.6558145811503295,
+          "byteMean": 201.9624165719553,
+          "seed": 22561861,
+          "incOffset": 66,
+          "incDur": 1426,
+          "incPeak": 12.399457959202214
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.28489377154146533,
+          "byteMean": 115.55657263348817,
+          "seed": 22561959,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cron",
+          "display": "cron",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.16959452419949234,
+          "byteMean": 151.75216625845474,
+          "seed": 22562057,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "systemd-resolved",
+          "display": "systemd-resolved",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.43289341825562405,
+          "byteMean": 135.06435381750134,
+          "seed": 22562155,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-25",
+        "hostname": "host-n-25",
+        "role": "user",
+        "zone": "cn-north-1",
+        "profile": "standard",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 31138512896,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "payment-svc",
+          "display": "payment-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.2296591036845932,
+          "byteMean": 210.68496722993353,
+          "seed": 22661276,
+          "incOffset": 127,
+          "incDur": 2085,
+          "incPeak": 2373.9281067810853
+        },
+        {
+          "name": "inventory-svc",
+          "display": "inventory-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 2.044413085418976,
+          "byteMean": 226.58495227438013,
+          "seed": 22661374,
+          "incOffset": 116,
+          "incDur": 618,
+          "incPeak": 12.591247088537685
+        },
+        {
+          "name": "audit-log",
+          "display": "audit-log",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 12.494335604351512,
+          "byteMean": 179.34744717869245,
+          "seed": 22661472,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "kafka-consumer",
+          "display": "kafka-consumer",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 17.31386541403929,
+          "byteMean": 196.4612340137281,
+          "seed": 22661570,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "scheduler",
+          "display": "scheduler",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.472464643367253,
+          "byteMean": 133.82642868955347,
+          "seed": 22661668,
+          "incOffset": 101,
+          "incDur": 763,
+          "incPeak": 9.117777225020419
+        },
+        {
+          "name": "worker-pool",
+          "display": "worker-pool",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.2633957961087896,
+          "byteMean": 162.07407831465426,
+          "seed": 22661766,
+          "incOffset": 159,
+          "incDur": 755,
+          "incPeak": 3.5354811236444825
+        },
+        {
+          "name": "db-writer",
+          "display": "db-writer",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.7217993709285737,
+          "byteMean": 182.13945409687997,
+          "seed": 22661864,
+          "incOffset": 40,
+          "incDur": 1186,
+          "incPeak": 7.607330932691028
+        },
+        {
+          "name": "systemd-resolved",
+          "display": "systemd-resolved",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.030273111999873117,
+          "byteMean": 102.52539448191533,
+          "seed": 22661962,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "kubelet",
+          "display": "kubelet",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.22279155131781825,
+          "byteMean": 124.18985205799197,
+          "seed": 22662060,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.42854510999115963,
+          "byteMean": 146.9278324070864,
+          "seed": 22662158,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "retry-worker",
+          "display": "retry-worker",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 1.2988643433107245,
+          "byteMean": 230.0249710353239,
+          "seed": 22662256,
+          "incOffset": 66,
+          "incDur": 889,
+          "incPeak": 1380.300155033903
+        },
+        {
+          "name": "search-api",
+          "display": "search-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.384090569710333,
+          "byteMean": 223.78046298134552,
+          "seed": 22662354,
+          "incOffset": 120,
+          "incDur": 900,
+          "incPeak": 7.152271709131
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-26",
+        "hostname": "host-e-26",
+        "role": "order-edge",
+        "zone": "cn-east-2",
+        "profile": "memory-box",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 36507222016,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "volatile",
+            "name": "tmpfs runtime journal",
+            "backend": "memory",
+            "path": "/run/log/logd",
+            "maxUseBytes": 134217728,
+            "segmentMaxBytes": 8388608,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 50000
+        },
+        "rebootsSec": [
+          87000
+        ]
+      },
+      "services": [
+        {
+          "name": "user-svc",
+          "display": "user-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.7652728048215474,
+          "byteMean": 249.66869011588102,
+          "seed": 22761279,
+          "incOffset": 69,
+          "incDur": 2317,
+          "incPeak": 1805.1057712973518
+        },
+        {
+          "name": "settlement-svc",
+          "display": "settlement-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 0.6736158673620726,
+          "byteMean": 232.94652507901688,
+          "seed": 22761377,
+          "incOffset": 155,
+          "incDur": 667,
+          "incPeak": 4.952892212658548
+        },
+        {
+          "name": "kafka-consumer",
+          "display": "kafka-consumer",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 40.14641339111229,
+          "byteMean": 219.5029663934405,
+          "seed": 22761475,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cache-warm",
+          "display": "cache-warm",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 25.90916416006697,
+          "byteMean": 175.04119925090413,
+          "seed": 22761573,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "message-bus",
+          "display": "message-bus",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.3181207240560147,
+          "byteMean": 214.22984631065233,
+          "seed": 22761671,
+          "incOffset": 229,
+          "incDur": 1583,
+          "incPeak": 7.570830963069882
+        },
+        {
+          "name": "report-svc",
+          "display": "report-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.7622326017538645,
+          "byteMean": 240.5593793594699,
+          "seed": 22761769,
+          "incOffset": 289,
+          "incDur": 1340,
+          "incPeak": 15.193647759550887
+        },
+        {
+          "name": "product-api",
+          "display": "product-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.3070769842248664,
+          "byteMean": 194.1447624224828,
+          "seed": 22761867,
+          "incOffset": 217,
+          "incDur": 1246,
+          "incPeak": 12.430570405180928
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.4036509184276958,
+          "byteMean": 113.966665808231,
+          "seed": 22761965,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.47131799738183927,
+          "byteMean": 91.37027647850101,
+          "seed": 22762063,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.4790758094809461,
+          "byteMean": 155.07873972804109,
+          "seed": 22762161,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-27",
+        "hostname": "host-s-27",
+        "role": "order",
+        "zone": "cn-south-1",
+        "profile": "standard",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 35433480192,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "checkout-svc",
+          "display": "checkout-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.71551823110603,
+          "byteMean": 240.72279233186848,
+          "seed": 22861282,
+          "incOffset": 50,
+          "incDur": 1042,
+          "incPeak": 1779.1757247563075
+        },
+        {
+          "name": "order-svc",
+          "display": "order-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.0716004418492568,
+          "byteMean": 215.86630539778304,
+          "seed": 22861380,
+          "incOffset": 213,
+          "incDur": 1112,
+          "incPeak": 7.603096109937924
+        },
+        {
+          "name": "cache-warm",
+          "display": "cache-warm",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 41.144924189117376,
+          "byteMean": 113.36383772860343,
+          "seed": 22861478,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "metrics-collector",
+          "display": "metrics-collector",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 46.686646354609536,
+          "byteMean": 195.2133650092068,
+          "seed": 22861576,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cart-api",
+          "display": "cart-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.552958921097343,
+          "byteMean": 159.96024907169635,
+          "seed": 22861674,
+          "incOffset": 69,
+          "incDur": 1506,
+          "incPeak": 6.392841340091257
+        },
+        {
+          "name": "notify-svc",
+          "display": "notify-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.601408127241666,
+          "byteMean": 196.42250487407432,
+          "seed": 22861772,
+          "incOffset": 242,
+          "incDur": 638,
+          "incPeak": 13.18221808199549
+        },
+        {
+          "name": "scheduler",
+          "display": "scheduler",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.0622630623254854,
+          "byteMean": 239.90496894891925,
+          "seed": 22861870,
+          "incOffset": 134,
+          "incDur": 971,
+          "incPeak": 11.788549681220879
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.17649470314626775,
+          "byteMean": 154.19553925093336,
+          "seed": 22861968,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.2754899371774693,
+          "byteMean": 142.90061326972264,
+          "seed": 22862066,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.4479521089073824,
+          "byteMean": 156.83831916969007,
+          "seed": 22862164,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-28",
+        "hostname": "host-a-28",
+        "role": "payment",
+        "zone": "ap-southeast-1",
+        "profile": "slow-forward",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 26843545600,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 150,
+          "burstEvents": 240,
+          "queueMaxEvents": 20000
+        }
+      },
+      "services": [
+        {
+          "name": "user-svc",
+          "display": "user-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 0.8509366850242361,
+          "byteMean": 259.30905018134155,
+          "seed": 22961285,
+          "incOffset": 156,
+          "incDur": 1890,
+          "incPeak": 2490.1321853368836
+        },
+        {
+          "name": "settlement-svc",
+          "display": "settlement-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.0185314657644888,
+          "byteMean": 196.41104140342753,
+          "seed": 22961383,
+          "incOffset": 125,
+          "incDur": 798,
+          "incPeak": 7.016441568548376
+        },
+        {
+          "name": "kafka-consumer",
+          "display": "kafka-consumer",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 24.096415661858572,
+          "byteMean": 169.50585863860906,
+          "seed": 22961481,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cache-warm",
+          "display": "cache-warm",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 23.928641019230017,
+          "byteMean": 141.52883508570963,
+          "seed": 22961579,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cart-api",
+          "display": "cart-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.437517290717521,
+          "byteMean": 139.50966023334942,
+          "seed": 22961677,
+          "incOffset": 56,
+          "incDur": 1044,
+          "incPeak": 6.897472975673724
+        },
+        {
+          "name": "notify-svc",
+          "display": "notify-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.04390055657203,
+          "byteMean": 225.1097085989336,
+          "seed": 22961775,
+          "incOffset": 48,
+          "incDur": 1351,
+          "incPeak": 17.545396258932055
+        },
+        {
+          "name": "scheduler",
+          "display": "scheduler",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.340811052883617,
+          "byteMean": 249.06935577562967,
+          "seed": 22961873,
+          "incOffset": 254,
+          "incDur": 1110,
+          "incPeak": 14.831711536770452
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.4639214774902415,
+          "byteMean": 136.5370083386175,
+          "seed": 22961971,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.11620786341340733,
+          "byteMean": 99.97431393917377,
+          "seed": 22962069,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.43733256418361954,
+          "byteMean": 80.27176143049743,
+          "seed": 22962167,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "timeout-scanner",
+          "display": "timeout-scanner",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 0.6095350707859368,
+          "byteMean": 248.1205351566068,
+          "seed": 22962265,
+          "incOffset": 199,
+          "incDur": 829,
+          "incPeak": 1317.7626985979932
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-29",
+        "hostname": "host-n-29",
+        "role": "cache",
+        "zone": "cn-north-1",
+        "profile": "tight-limit",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 33285996544,
+        "defaultLimit": {
+          "intervalSec": 10,
+          "burst": 120
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 1073741824,
+            "segmentMaxBytes": 33554432,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "api-gateway",
+          "display": "api-gateway",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.3681241292142856,
+          "byteMean": 268.41143596397404,
+          "seed": 23061288,
+          "incOffset": 161,
+          "incDur": 1173,
+          "incPeak": 1448.9347026157652
+        },
+        {
+          "name": "auth-svc",
+          "display": "auth-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.6633532776032327,
+          "byteMean": 241.98707911205264,
+          "seed": 23061386,
+          "incOffset": 133,
+          "incDur": 1241,
+          "incPeak": 9.699249071197658
+        },
+        {
+          "name": "metrics-collector",
+          "display": "metrics-collector",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 38.22762697118785,
+          "byteMean": 139.84009680561155,
+          "seed": 23061484,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "audit-log",
+          "display": "audit-log",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 10.308503583920864,
+          "byteMean": 195.46632458766763,
+          "seed": 23061582,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "message-bus",
+          "display": "message-bus",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.3979190055387662,
+          "byteMean": 186.63920530455232,
+          "seed": 23061680,
+          "incOffset": 201,
+          "incDur": 1467,
+          "incPeak": 20.0406451850963
+        },
+        {
+          "name": "report-svc",
+          "display": "report-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.023441701798717,
+          "byteMean": 140.3047987071168,
+          "seed": 23061778,
+          "incOffset": 124,
+          "incDur": 1211,
+          "incPeak": 18.251101337701023
+        },
+        {
+          "name": "product-api",
+          "display": "product-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.7076571516803156,
+          "byteMean": 169.95449063115942,
+          "seed": 23061876,
+          "incOffset": 166,
+          "incDur": 1013,
+          "incPeak": 9.484314588009024
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.15464729520533288,
+          "byteMean": 97.5123827677759,
+          "seed": 23061974,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cron",
+          "display": "cron",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.27172377341004583,
+          "byteMean": 119.70775250207633,
+          "seed": 23062072,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "systemd-resolved",
+          "display": "systemd-resolved",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.2748063877026905,
+          "byteMean": 96.70964510025614,
+          "seed": 23062170,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "worker-pool",
+          "display": "worker-pool",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.706765540646341,
+          "byteMean": 167.65678590746515,
+          "seed": 23062365,
+          "incOffset": 120,
+          "incDur": 900,
+          "incPeak": 8.120296621939023
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-30",
+        "hostname": "host-e-30",
+        "role": "api",
+        "zone": "cn-east-2",
+        "profile": "hardened",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 28991029248,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          },
+          {
+            "id": "critical",
+            "name": "critical services (dedicated)",
+            "backend": "disk",
+            "path": "/var/log/logd/critical",
+            "maxUseBytes": 4294967296,
+            "segmentMaxBytes": 67108864,
+            "services": [
+              "settlement-svc",
+              "payment-svc"
+            ]
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 8000,
+          "burstEvents": 16000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "settlement-svc",
+          "display": "settlement-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.6313377820585067,
+          "byteMean": 302.9118469928698,
+          "seed": 23161291,
+          "incOffset": 97,
+          "incDur": 1034,
+          "incPeak": 1523.8099270242708
+        },
+        {
+          "name": "payment-svc",
+          "display": "payment-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 2.0642097286678447,
+          "byteMean": 166.3985598434448,
+          "seed": 23161389,
+          "incOffset": 28,
+          "incDur": 609,
+          "incPeak": 10.535810220627557
+        },
+        {
+          "name": "log-shipper",
+          "display": "log-shipper",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 9.972651282367266,
+          "byteMean": 113.99992696027479,
+          "seed": 23161487,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "node-exporter",
+          "display": "node-exporter",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 26.14695893014994,
+          "byteMean": 131.75706849338945,
+          "seed": 23161585,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "report-svc",
+          "display": "report-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.1667765273875867,
+          "byteMean": 137.20809868520234,
+          "seed": 23161683,
+          "incOffset": 291,
+          "incDur": 864,
+          "incPeak": 6.457505855416168
+        },
+        {
+          "name": "product-api",
+          "display": "product-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.4195118498945067,
+          "byteMean": 169.88836686482313,
+          "seed": 23161781,
+          "incOffset": 238,
+          "incDur": 1594,
+          "incPeak": 19.67589333235494
+        },
+        {
+          "name": "search-api",
+          "display": "search-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.7776908639752966,
+          "byteMean": 162.0212047185015,
+          "seed": 23161879,
+          "incOffset": 270,
+          "incDur": 1063,
+          "incPeak": 6.1027556651969554
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.44082221488860324,
+          "byteMean": 97.05902455212387,
+          "seed": 23161977,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.18141492819153424,
+          "byteMean": 132.7225381925337,
+          "seed": 23162075,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cron",
+          "display": "cron",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.1859433377760949,
+          "byteMean": 89.79234035479128,
+          "seed": 23162173,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-31",
+        "hostname": "host-s-31",
+        "role": "gateway",
+        "zone": "cn-south-1",
+        "profile": "standard",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 26843545600,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        },
+        "rebootsSec": [
+          43200
+        ]
+      },
+      "services": [
+        {
+          "name": "api-gateway",
+          "display": "api-gateway",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.5508778549324613,
+          "byteMean": 301.3759441649291,
+          "seed": 23261294,
+          "incOffset": 140,
+          "incDur": 1063,
+          "incPeak": 2548.824438801335
+        },
+        {
+          "name": "auth-svc",
+          "display": "auth-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 2.6605802101360068,
+          "byteMean": 208.71679956143205,
+          "seed": 23261392,
+          "incOffset": 46,
+          "incDur": 705,
+          "incPeak": 18.048700016846887
+        },
+        {
+          "name": "metrics-collector",
+          "display": "metrics-collector",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 20.111783912638078,
+          "byteMean": 204.95992835867932,
+          "seed": 23261490,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "audit-log",
+          "display": "audit-log",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 12.551404444798887,
+          "byteMean": 169.18214125673367,
+          "seed": 23261588,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "product-api",
+          "display": "product-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.5376582154452123,
+          "byteMean": 129.50000439162153,
+          "seed": 23261686,
+          "incOffset": 139,
+          "incDur": 1444,
+          "incPeak": 6.450527590091029
+        },
+        {
+          "name": "search-api",
+          "display": "search-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.4897060290702413,
+          "byteMean": 195.42629267909635,
+          "seed": 23261784,
+          "incOffset": 148,
+          "incDur": 1480,
+          "incPeak": 6.918815205875854
+        },
+        {
+          "name": "cart-api",
+          "display": "cart-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.945508640530868,
+          "byteMean": 190.72851892442472,
+          "seed": 23261882,
+          "incOffset": 118,
+          "incDur": 948,
+          "incPeak": 12.021223922339273
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.23773816123051797,
+          "byteMean": 99.80330453285225,
+          "seed": 23261980,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cron",
+          "display": "cron",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.052198702306454514,
+          "byteMean": 80.83634431444428,
+          "seed": 23262078,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "systemd-resolved",
+          "display": "systemd-resolved",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.08194680096833443,
+          "byteMean": 140.6249372246946,
+          "seed": 23262176,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "fallback-svc",
+          "display": "fallback-svc",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 1.2291115005052289,
+          "byteMean": 264.0877007125961,
+          "seed": 23262274,
+          "incOffset": 239,
+          "incDur": 1125,
+          "incPeak": 1029.216841249617
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-32",
+        "hostname": "host-a-32",
+        "role": "api",
+        "zone": "ap-southeast-1",
+        "profile": "standard",
+        "volumeBytes": 21474836480,
+        "otherUsedBytes": 19864223744,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "payment-svc",
+          "display": "payment-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.6338915741101658,
+          "byteMean": 213.900290779825,
+          "seed": 23361297,
+          "incOffset": 139,
+          "incDur": 2001,
+          "incPeak": 3522.3602087832546
+        },
+        {
+          "name": "inventory-svc",
+          "display": "inventory-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 0.6381863099671414,
+          "byteMean": 233.46368456030703,
+          "seed": 23361395,
+          "incOffset": 205,
+          "incDur": 788,
+          "incPeak": 3.1945474510283565
+        },
+        {
+          "name": "audit-log",
+          "display": "audit-log",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 21.425339808987054,
+          "byteMean": 178.4054814565287,
+          "seed": 23361493,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "kafka-consumer",
+          "display": "kafka-consumer",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 31.083450586219985,
+          "byteMean": 171.12569844014604,
+          "seed": 23361591,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "db-writer",
+          "display": "db-writer",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.8613121137447606,
+          "byteMean": 208.1586299537667,
+          "seed": 23361689,
+          "incOffset": 212,
+          "incDur": 648,
+          "incPeak": 15.502384442072888
+        },
+        {
+          "name": "cache-proxy",
+          "display": "cache-proxy",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.1453290731733334,
+          "byteMean": 224.21079482148338,
+          "seed": 23361787,
+          "incOffset": 194,
+          "incDur": 1178,
+          "incPeak": 17.822009010590993
+        },
+        {
+          "name": "message-bus",
+          "display": "message-bus",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.4157067145402005,
+          "byteMean": 219.74551890702173,
+          "seed": 23361885,
+          "incOffset": 246,
+          "incDur": 652,
+          "incPeak": 16.9956614271569
+        },
+        {
+          "name": "systemd-resolved",
+          "display": "systemd-resolved",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.20721976988135746,
+          "byteMean": 136.49791902409447,
+          "seed": 23361983,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "kubelet",
+          "display": "kubelet",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.2463142286138591,
+          "byteMean": 101.77694442492358,
+          "seed": 23362081,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.2040233909757105,
+          "byteMean": 139.92538524629734,
+          "seed": 23362179,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-33",
+        "hostname": "host-n-33",
+        "role": "order",
+        "zone": "cn-north-1",
+        "profile": "standard",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 20401094656,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "inventory-svc",
+          "display": "inventory-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.4406760143554855,
+          "byteMean": 302.2219563172584,
+          "seed": 23461300,
+          "incOffset": 146,
+          "incDur": 2029,
+          "incPeak": 2282.28386581994
+        },
+        {
+          "name": "api-gateway",
+          "display": "api-gateway",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 0.9417822415159421,
+          "byteMean": 217.2267758408515,
+          "seed": 23461398,
+          "incOffset": 33,
+          "incDur": 1091,
+          "incPeak": 4.889627020752061
+        },
+        {
+          "name": "sync-worker",
+          "display": "sync-worker",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 12.153773066071667,
+          "byteMean": 162.02360137054083,
+          "seed": 23461496,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "log-shipper",
+          "display": "log-shipper",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 35.43834386157949,
+          "byteMean": 210.80469867244742,
+          "seed": 23461594,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "report-svc",
+          "display": "report-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.454105645612682,
+          "byteMean": 212.22881465764672,
+          "seed": 23461692,
+          "incOffset": 34,
+          "incDur": 683,
+          "incPeak": 14.75724661560371
+        },
+        {
+          "name": "product-api",
+          "display": "product-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.163339640052819,
+          "byteMean": 206.05447577666587,
+          "seed": 23461790,
+          "incOffset": 232,
+          "incDur": 1186,
+          "incPeak": 5.982509068850875
+        },
+        {
+          "name": "search-api",
+          "display": "search-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.7453446052083965,
+          "byteMean": 248.61737823311606,
+          "seed": 23461888,
+          "incOffset": 41,
+          "incDur": 1468,
+          "incPeak": 18.779279828135166
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.12218600967227856,
+          "byteMean": 114.0319959579186,
+          "seed": 23461986,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.17494820990920798,
+          "byteMean": 99.92189910529639,
+          "seed": 23462084,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "otel-collector",
+          "display": "otel-collector",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.13296720362710246,
+          "byteMean": 120.97933756809579,
+          "seed": 23462182,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "report-svc-2",
+          "display": "report-svc-2",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.5430597293840123,
+          "byteMean": 141.7369096493118,
+          "seed": 23462377,
+          "incOffset": 120,
+          "incDur": 900,
+          "incPeak": 7.629179188152037
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-34",
+        "hostname": "host-e-34",
+        "role": "cache",
+        "zone": "cn-east-2",
+        "profile": "mixed-bad",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 30064771072,
+        "defaultLimit": {
+          "intervalSec": 10,
+          "burst": 80
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 134217728,
+            "segmentMaxBytes": 16777216,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 200,
+          "burstEvents": 400,
+          "queueMaxEvents": 10000
+        }
+      },
+      "services": [
+        {
+          "name": "payment-svc",
+          "display": "payment-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 0.7316795101073763,
+          "byteMean": 308.6942698639585,
+          "seed": 23561303,
+          "incOffset": 33,
+          "incDur": 2336,
+          "incPeak": 5374.2161379398585
+        },
+        {
+          "name": "inventory-svc",
+          "display": "inventory-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.6127062591410015,
+          "byteMean": 155.9128493084346,
+          "seed": 23561401,
+          "incOffset": 87,
+          "incDur": 1002,
+          "incPeak": 7.986119099292142
+        },
+        {
+          "name": "audit-log",
+          "display": "audit-log",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 39.58988963555481,
+          "byteMean": 135.52172106566647,
+          "seed": 23561499,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "kafka-consumer",
+          "display": "kafka-consumer",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 31.406390845990003,
+          "byteMean": 127.77941682267377,
+          "seed": 23561597,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "product-api",
+          "display": "product-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.159419489828841,
+          "byteMean": 209.94332788861814,
+          "seed": 23561695,
+          "incOffset": 180,
+          "incDur": 1109,
+          "incPeak": 13.86131282557151
+        },
+        {
+          "name": "search-api",
+          "display": "search-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.502064680992394,
+          "byteMean": 154.39286773095148,
+          "seed": 23561793,
+          "incOffset": 132,
+          "incDur": 1316,
+          "incPeak": 15.364261915982253
+        },
+        {
+          "name": "cart-api",
+          "display": "cart-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.42647018467691,
+          "byteMean": 149.0721705917808,
+          "seed": 23561891,
+          "incOffset": 253,
+          "incDur": 956,
+          "incPeak": 10.847705181568593
+        },
+        {
+          "name": "systemd-resolved",
+          "display": "systemd-resolved",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.44980800716073943,
+          "byteMean": 127.1639527928958,
+          "seed": 23561989,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "kubelet",
+          "display": "kubelet",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.326120804052081,
+          "byteMean": 107.66939269588973,
+          "seed": 23562087,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.23165307320801648,
+          "byteMean": 113.19619473931478,
+          "seed": 23562185,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "dead-letter-processor",
+          "display": "dead-letter-processor",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 1.914917354956744,
+          "byteMean": 285.27370748503125,
+          "seed": 23562283,
+          "incOffset": 221,
+          "incDur": 1095,
+          "incPeak": 731.7294359460979
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-35",
+        "hostname": "host-s-35",
+        "role": "batch",
+        "zone": "cn-south-1",
+        "profile": "slow-forward",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 30064771072,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 180,
+          "burstEvents": 240,
+          "queueMaxEvents": 20000
+        }
+      },
+      "services": [
+        {
+          "name": "user-svc",
+          "display": "user-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.181240128256749,
+          "byteMean": 260.4030539897625,
+          "seed": 23661306,
+          "incOffset": 133,
+          "incDur": 2221,
+          "incPeak": 3491.5757526375482
+        },
+        {
+          "name": "settlement-svc",
+          "display": "settlement-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 2.0882519417366243,
+          "byteMean": 203.07923777476583,
+          "seed": 23661404,
+          "incOffset": 73,
+          "incDur": 728,
+          "incPeak": 16.16071527786985
+        },
+        {
+          "name": "kafka-consumer",
+          "display": "kafka-consumer",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 26.45738997148153,
+          "byteMean": 168.58717069662325,
+          "seed": 23661502,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cache-warm",
+          "display": "cache-warm",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 37.441916125118894,
+          "byteMean": 219.20812882532732,
+          "seed": 23661600,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "scheduler",
+          "display": "scheduler",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.3532434663025126,
+          "byteMean": 209.7484173698223,
+          "seed": 23661698,
+          "incOffset": 4,
+          "incDur": 1077,
+          "incPeak": 9.21029259045581
+        },
+        {
+          "name": "worker-pool",
+          "display": "worker-pool",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.4220248109117182,
+          "byteMean": 157.45647667752223,
+          "seed": 23661796,
+          "incOffset": 15,
+          "incDur": 1641,
+          "incPeak": 8.089622611445
+        },
+        {
+          "name": "db-writer",
+          "display": "db-writer",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.9830828296100886,
+          "byteMean": 148.53751914254718,
+          "seed": 23661894,
+          "incOffset": 160,
+          "incDur": 1179,
+          "incPeak": 13.70747188187292
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.194717829353386,
+          "byteMean": 90.35746056226407,
+          "seed": 23661992,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.35018347692137985,
+          "byteMean": 158.21319591390576,
+          "seed": 23662090,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.18122604351677743,
+          "byteMean": 132.67276396050494,
+          "seed": 23662188,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-36",
+        "hostname": "host-a-36",
+        "role": "worker",
+        "zone": "ap-southeast-1",
+        "profile": "tiny-disk",
+        "volumeBytes": 53687091200,
+        "otherUsedBytes": 13958643712,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 134217728,
+            "segmentMaxBytes": 16777216,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "user-svc",
+          "display": "user-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 0.8753967125581665,
+          "byteMean": 252.9421696248597,
+          "seed": 23761309,
+          "incOffset": 168,
+          "incDur": 1106,
+          "incPeak": 2416.179111652085
+        },
+        {
+          "name": "settlement-svc",
+          "display": "settlement-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.078636539686214,
+          "byteMean": 237.0440725749213,
+          "seed": 23761407,
+          "incOffset": 125,
+          "incDur": 893,
+          "incPeak": 8.463298559651893
+        },
+        {
+          "name": "kafka-consumer",
+          "display": "kafka-consumer",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 8.142398931806806,
+          "byteMean": 166.72538546421896,
+          "seed": 23761505,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cache-warm",
+          "display": "cache-warm",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 22.2004966559797,
+          "byteMean": 159.55967415180814,
+          "seed": 23761603,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "db-writer",
+          "display": "db-writer",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 4.144734193828127,
+          "byteMean": 163.71282172600948,
+          "seed": 23761701,
+          "incOffset": 272,
+          "incDur": 923,
+          "incPeak": 11.949636752646267
+        },
+        {
+          "name": "cache-proxy",
+          "display": "cache-proxy",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.421307021751776,
+          "byteMean": 188.48788907858258,
+          "seed": 23761799,
+          "incOffset": 27,
+          "incDur": 698,
+          "incPeak": 19.268783361388945
+        },
+        {
+          "name": "message-bus",
+          "display": "message-bus",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.0711929108221923,
+          "byteMean": 201.93064646918364,
+          "seed": 23761897,
+          "incOffset": 209,
+          "incDur": 1630,
+          "incPeak": 11.327379430477219
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.07231712258039902,
+          "byteMean": 98.82555512629159,
+          "seed": 23761995,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.37846552884932705,
+          "byteMean": 140.5460093884906,
+          "seed": 23762093,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.08242468179176084,
+          "byteMean": 111.48782637435421,
+          "seed": 23762191,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-37",
+        "hostname": "host-n-37",
+        "role": "web-edge",
+        "zone": "cn-north-1",
+        "profile": "memory-box",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 32212254720,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "volatile",
+            "name": "tmpfs runtime journal",
+            "backend": "memory",
+            "path": "/run/log/logd",
+            "maxUseBytes": 134217728,
+            "segmentMaxBytes": 8388608,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 50000
+        },
+        "rebootsSec": [
+          21600
+        ]
+      },
+      "services": [
+        {
+          "name": "user-svc",
+          "display": "user-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 0.9938296148730723,
+          "byteMean": 244.4209589475668,
+          "seed": 23861312,
+          "incOffset": 135,
+          "incDur": 1552,
+          "incPeak": 2204.1445431577285
+        },
+        {
+          "name": "settlement-svc",
+          "display": "settlement-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.1247702853497283,
+          "byteMean": 238.01969679186357,
+          "seed": 23861410,
+          "incOffset": 191,
+          "incDur": 1222,
+          "incPeak": 7.444060427042155
+        },
+        {
+          "name": "kafka-consumer",
+          "display": "kafka-consumer",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 32.279008528066456,
+          "byteMean": 173.48760490334598,
+          "seed": 23861508,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cache-warm",
+          "display": "cache-warm",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 14.796001766714758,
+          "byteMean": 166.36851080664323,
+          "seed": 23861606,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "message-bus",
+          "display": "message-bus",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.7294136366374744,
+          "byteMean": 240.00851134417294,
+          "seed": 23861704,
+          "incOffset": 163,
+          "incDur": 694,
+          "incPeak": 13.358345763097464
+        },
+        {
+          "name": "report-svc",
+          "display": "report-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.6815737296402586,
+          "byteMean": 129.45580562677964,
+          "seed": 23861802,
+          "incOffset": 188,
+          "incDur": 1595,
+          "incPeak": 11.779030874125498
+        },
+        {
+          "name": "product-api",
+          "display": "product-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.3019873685924503,
+          "byteMean": 204.07102968275805,
+          "seed": 23861900,
+          "incOffset": 201,
+          "incDur": 1544,
+          "incPeak": 6.460351292046727
+        },
+        {
+          "name": "cert-manager",
+          "display": "cert-manager",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.4100005104561707,
+          "byteMean": 121.71947924873825,
+          "seed": 23861998,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "config-watcher",
+          "display": "config-watcher",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.1893921863170792,
+          "byteMean": 140.65130247395706,
+          "seed": 23862096,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "backup-agent",
+          "display": "backup-agent",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.1860442641556364,
+          "byteMean": 136.392485542258,
+          "seed": 23862194,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "retry-worker",
+          "display": "retry-worker",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 1.785384492815805,
+          "byteMean": 266.51771461601527,
+          "seed": 23862292,
+          "incOffset": 214,
+          "incDur": 774,
+          "incPeak": 667.3821796823028
+        },
+        {
+          "name": "notify-svc",
+          "display": "notify-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.6821829616717046,
+          "byteMean": 194.99837297292981,
+          "seed": 23862390,
+          "incOffset": 120,
+          "incDur": 900,
+          "incPeak": 8.046548885015113
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-38",
+        "hostname": "host-e-38",
+        "role": "payment-edge",
+        "zone": "cn-east-2",
+        "profile": "memory-box",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 28991029248,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "volatile",
+            "name": "tmpfs runtime journal",
+            "backend": "memory",
+            "path": "/run/log/logd",
+            "maxUseBytes": 134217728,
+            "segmentMaxBytes": 8388608,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 50000
+        },
+        "rebootsSec": [
+          87600
+        ]
+      },
+      "services": [
+        {
+          "name": "order-svc",
+          "display": "order-svc",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 0.4334352717015401,
+          "byteMean": 248.01770582007478,
+          "seed": 23961315,
+          "incOffset": 82,
+          "incDur": 1565,
+          "incPeak": 3650.304783124409
+        },
+        {
+          "name": "user-svc",
+          "display": "user-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.6421083582710818,
+          "byteMean": 169.34596984206613,
+          "seed": 23961413,
+          "incOffset": 125,
+          "incDur": 883,
+          "incPeak": 10.214362543143023
+        },
+        {
+          "name": "node-exporter",
+          "display": "node-exporter",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 34.019461996575394,
+          "byteMean": 205.45106507459084,
+          "seed": 23961511,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "nginx-access",
+          "display": "nginx-access",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 33.75667749162595,
+          "byteMean": 123.770131387543,
+          "seed": 23961609,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "worker-pool",
+          "display": "worker-pool",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.607102405864621,
+          "byteMean": 195.97533427369126,
+          "seed": 23961707,
+          "incOffset": 155,
+          "incDur": 1620,
+          "incPeak": 19.027405321583398
+        },
+        {
+          "name": "db-writer",
+          "display": "db-writer",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.301354212889502,
+          "byteMean": 237.30175621465872,
+          "seed": 23961805,
+          "incOffset": 216,
+          "incDur": 791,
+          "incPeak": 16.766361282001633
+        },
+        {
+          "name": "cache-proxy",
+          "display": "cache-proxy",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.318608371634051,
+          "byteMean": 177.75485837445706,
+          "seed": 23961903,
+          "incOffset": 8,
+          "incDur": 824,
+          "incPeak": 3.4707146126121264
+        },
+        {
+          "name": "cron",
+          "display": "cron",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.4218393829433662,
+          "byteMean": 139.38549823563744,
+          "seed": 23962001,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "systemd-resolved",
+          "display": "systemd-resolved",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.24380669721473144,
+          "byteMean": 119.95859889643629,
+          "seed": 23962099,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "kubelet",
+          "display": "kubelet",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.1448101271325446,
+          "byteMean": 147.02931382625604,
+          "seed": 23962197,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-39",
+        "hostname": "host-s-39",
+        "role": "user",
+        "zone": "cn-south-1",
+        "profile": "tight-limit",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 42949672960,
+        "defaultLimit": {
+          "intervalSec": 10,
+          "burst": 120
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 1073741824,
+            "segmentMaxBytes": 33554432,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "api-gateway",
+          "display": "api-gateway",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.3254841456104531,
+          "byteMean": 228.79389167782588,
+          "seed": 24061318,
+          "incOffset": 47,
+          "incDur": 1850,
+          "incPeak": 2415.0237164180057
+        },
+        {
+          "name": "auth-svc",
+          "display": "auth-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.150939038352134,
+          "byteMean": 151.78382701445312,
+          "seed": 24061416,
+          "incOffset": 228,
+          "incDur": 1419,
+          "incPeak": 7.371923102515103
+        },
+        {
+          "name": "metrics-collector",
+          "display": "metrics-collector",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 31.880726407060735,
+          "byteMean": 148.74846838914974,
+          "seed": 24061514,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "audit-log",
+          "display": "audit-log",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 18.151339337786602,
+          "byteMean": 158.38525291747874,
+          "seed": 24061612,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "db-writer",
+          "display": "db-writer",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.691646721399351,
+          "byteMean": 240.69450356366136,
+          "seed": 24061710,
+          "incOffset": 168,
+          "incDur": 908,
+          "incPeak": 5.588526751892818
+        },
+        {
+          "name": "cache-proxy",
+          "display": "cache-proxy",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 3.8519057614619294,
+          "byteMean": 121.75555749131165,
+          "seed": 24061808,
+          "incOffset": 29,
+          "incDur": 1732,
+          "incPeak": 12.949021170200078
+        },
+        {
+          "name": "message-bus",
+          "display": "message-bus",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 0.9603068456149904,
+          "byteMean": 178.92546867115527,
+          "seed": 24061906,
+          "incOffset": 204,
+          "incDur": 1100,
+          "incPeak": 5.675846601254733
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.21374001295983283,
+          "byteMean": 149.3929595263121,
+          "seed": 24062004,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cron",
+          "display": "cron",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.19980711193195574,
+          "byteMean": 137.35102518761386,
+          "seed": 24062102,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "systemd-resolved",
+          "display": "systemd-resolved",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.10571076161532027,
+          "byteMean": 108.56509057880965,
+          "seed": 24062200,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        }
+      ]
+    },
+    {
+      "machine": {
+        "id": "m-40",
+        "hostname": "host-a-40",
+        "role": "batch",
+        "zone": "ap-southeast-1",
+        "profile": "standard",
+        "volumeBytes": 107374182400,
+        "otherUsedBytes": 23622320128,
+        "defaultLimit": {
+          "intervalSec": 30,
+          "burst": 10000
+        },
+        "stores": [
+          {
+            "id": "default",
+            "name": "persistent disk store",
+            "backend": "disk",
+            "path": "/var/log/logd",
+            "maxUseBytes": 2147483648,
+            "segmentMaxBytes": 67108864,
+            "default": true
+          }
+        ],
+        "forward": {
+          "enabled": true,
+          "ratePerSec": 5000,
+          "burstEvents": 10000,
+          "queueMaxEvents": 200000
+        }
+      },
+      "services": [
+        {
+          "name": "api-gateway",
+          "display": "api-gateway",
+          "critical": true,
+          "archetype": "incident_critical",
+          "baseRate": 1.1458466849210696,
+          "byteMean": 219.50511873914994,
+          "seed": 24161321,
+          "incOffset": 72,
+          "incDur": 1273,
+          "incPeak": 2594.853954643472
+        },
+        {
+          "name": "auth-svc",
+          "display": "auth-svc",
+          "critical": true,
+          "archetype": "normal",
+          "baseRate": 1.497771107812889,
+          "byteMean": 220.65613675747053,
+          "seed": 24161419,
+          "incOffset": 209,
+          "incDur": 1225,
+          "incPeak": 9.208628771950007
+        },
+        {
+          "name": "metrics-collector",
+          "display": "metrics-collector",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 13.949543545136109,
+          "byteMean": 182.4327185809544,
+          "seed": 24161517,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "audit-log",
+          "display": "audit-log",
+          "critical": false,
+          "archetype": "noisy",
+          "baseRate": 19.880144777604727,
+          "byteMean": 195.09056295791518,
+          "seed": 24161615,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "message-bus",
+          "display": "message-bus",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 2.6615681188689444,
+          "byteMean": 181.7922491436322,
+          "seed": 24161713,
+          "incOffset": 190,
+          "incDur": 669,
+          "incPeak": 14.634647163225996
+        },
+        {
+          "name": "report-svc",
+          "display": "report-svc",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 0.9342119891042902,
+          "byteMean": 205.61413746544503,
+          "seed": 24161811,
+          "incOffset": 94,
+          "incDur": 1369,
+          "incPeak": 4.340448017086703
+        },
+        {
+          "name": "product-api",
+          "display": "product-api",
+          "critical": false,
+          "archetype": "normal",
+          "baseRate": 1.2758449273314134,
+          "byteMean": 138.47653656545765,
+          "seed": 24161909,
+          "incOffset": 236,
+          "incDur": 1724,
+          "incPeak": 5.712533546299201
+        },
+        {
+          "name": "sshd",
+          "display": "sshd",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.43717701174925927,
+          "byteMean": 109.84527088580087,
+          "seed": 24162007,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "cron",
+          "display": "cron",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.20857571562828706,
+          "byteMean": 152.05397269683027,
+          "seed": 24162105,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "systemd-resolved",
+          "display": "systemd-resolved",
+          "critical": false,
+          "archetype": "quiet",
+          "baseRate": 0.3313279072489667,
+          "byteMean": 112.65839593186479,
+          "seed": 24162203,
+          "incOffset": 0,
+          "incDur": 0,
+          "incPeak": 0
+        },
+        {
+          "name": "timeout-scanner",
+          "display": "timeout-scanner",
+          "critical": false,
+          "archetype": "incident_normal",
+          "baseRate": 1.5372687983704512,
+          "byteMean": 187.89821039188553,
+          "seed": 24162301,
+          "incOffset": 227,
+          "incDur": 736,
+          "incPeak": 1224.8410586941911
+        }
+      ]
+    }
+  ]
+}
